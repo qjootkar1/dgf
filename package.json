@@ -1,0 +1,15 @@
+{
+  "name": "cs-web-tactical-fps",
+  "version": "1.0.0",
+  "description": "CS2-style Tactical FPS Web Game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
